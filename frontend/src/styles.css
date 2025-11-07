@@ -1,0 +1,98 @@
+body {
+  margin: 0;
+  background: #eef2f7;
+  font-family: Arial, sans-serif;
+}
+
+.app-container {
+  max-width: 650px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+.main-title {
+  text-align: center;
+  font-size: 34px;
+  font-weight: bold;
+  color: #2563eb;
+  margin-bottom: 30px;
+}
+
+.section-box {
+  background: #fff;
+  padding: 22px;
+  margin-bottom: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.section-title {
+  font-size: 20px;
+  margin-bottom: 15px;
+  font-weight: bold;
+  color: #333;
+}
+
+.input-box {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+.btn-blue {
+  width: 100%;
+  padding: 12px;
+  background: #2563eb;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-blue:hover {
+  background: #1e4ed8;
+}
+
+.btn-green {
+  width: 120px;
+  padding: 12px;
+  background: #16a34a;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-green:hover {
+  background: #15803d;
+}
+
+.option-line {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.room-code {
+  margin-top: 10px;
+  text-align: center;
+  color: green;
+  font-weight: bold;
+}
+
+.question-title {
+  text-align: center;
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.result-container {
+  margin-top: 20px;
+  text-align: center;
+}
